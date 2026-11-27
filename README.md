@@ -18,7 +18,7 @@ more than the public activity below.
   deterministic simulation testing built in. You write typed actors with mailboxes,
   supervision and timers, and the same code runs in `go test` on a seeded simulation that
   partitions the network, drops messages and crashes nodes, then replays any failure exactly
-  from its seed. <!-- lockstep:start -->[v0.2.0](https://github.com/hmdsefi/lockstep/releases/tag/v0.2.0) shipped on November 1. Next is [v0.3.0 (Phase 3)](https://github.com/hmdsefi/lockstep/milestone/4): Distribution.<!-- lockstep:end -->
+  from its seed. <!-- lockstep:start -->[v0.3.0](https://github.com/hmdsefi/lockstep/releases/tag/v0.3.0) shipped on November 27. Next is [v0.4.0 (Phase 4)](https://github.com/hmdsefi/lockstep/milestone/5): Tooling.<!-- lockstep:end -->
 - **[faultline](https://github.com/hmdsefi/faultline)**: deterministic simulation testing for
   Go. It runs a distributed system on a simulated network, disk and clock inside `go test`,
   injects faults like partitions, crashes and failed fsyncs, and replays any failing run

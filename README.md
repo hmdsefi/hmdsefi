@@ -29,6 +29,9 @@ more than the public activity below.
 ## Recent upstream contributions
 
 <!-- recent-prs:start -->
+- <img src="https://github.com/filecoin-project.png?size=32" width="16" height="16" alt=""> **filecoin-project/lotus**
+  - fix(sealing): schedule local moves to long-term storage with DisallowRemoteFinalize ([#13948](https://github.com/filecoin-project/lotus/pull/13948))
+  - fix(cli): reject API URLs that already end in the RPC path ([#13870](https://github.com/filecoin-project/lotus/pull/13870))
 - <img src="https://github.com/temporalio.png?size=32" width="16" height="16" alt=""> **temporalio/temporal**
   - Fix tdbg membership list-db ignoring --heartbeated-within ([#12757](https://github.com/temporalio/temporal/pull/12757))
   - Persist UpdateNamespace requests that only add bad binaries ([#12767](https://github.com/temporalio/temporal/pull/12767))
@@ -40,12 +43,8 @@ more than the public activity below.
   - Fix chaincode events resume after a transaction with no events ([#5632](https://github.com/hyperledger/fabric/pull/5632))
 - <img src="https://github.com/XTLS.png?size=32" width="16" height="16" alt=""> **XTLS/Xray-core**
   - Inbound: Close and remove the handler when it fails to start ([#7223](https://github.com/XTLS/Xray-core/pull/7223))
-- <img src="https://github.com/filecoin-project.png?size=32" width="16" height="16" alt=""> **filecoin-project/lotus**
-  - fix(cli): reject API URLs that already end in the RPC path ([#13870](https://github.com/filecoin-project/lotus/pull/13870))
-- <img src="https://github.com/llm-d.png?size=32" width="16" height="16" alt=""> **llm-d/llm-d-router**
-  - fix(sidecar): send a failed decode chunk as an SSE error event ([#3555](https://github.com/llm-d/llm-d-router/pull/3555))
 
-Plus [5 more in review](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Ahmdsefi+-user%3Ahmdsefi+-repo%3AGreedyC%2Fgograph+-repo%3Aabhijeetnardele24-hash%2Fgograph&type=pullrequests).
+Plus [4 more in review](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Ahmdsefi+-user%3Ahmdsefi+-repo%3AGreedyC%2Fgograph+-repo%3Aabhijeetnardele24-hash%2Fgograph&type=pullrequests).
 
 [All my merged pull requests to other projects](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Ahmdsefi+-user%3Ahmdsefi+-repo%3AGreedyC%2Fgograph+-repo%3Aabhijeetnardele24-hash%2Fgograph&type=pullrequests)
 <!-- recent-prs:end -->
